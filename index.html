@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This is ME</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="game-ui intro-active">
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <div id="intro-screen" class="intro-screen" role="dialog" aria-label="Press start">
+        <div class="intro-content">
+            <p class="game-badge">A M1MBO PRODUCTION</p>
+            <h1 class="intro-title">This is ME</h1>
+            <p class="intro-sub">Delhi · India · Player: Rudi</p>
+            <button type="button" id="start-btn" class="start-btn">
+                <span class="blink">▸</span> Press Start
+            </button>
+            <p class="intro-hint">Enter or click to begin</p>
+        </div>
+    </div>
+
+    <div class="game-shell">
+        <header class="game-header">
+            <p class="game-badge">PLAYER 1</p>
+            <h1 class="game-logo">This is ME</h1>
+            <p class="game-tagline">Photos · vibes · code</p>
+            <div class="status-bar">
+                <span>LVL 15</span>
+                <span class="status-divider">|</span>
+                <span>CLASS: Dev-in-training</span>
+            </div>
+        </header>
+
+        <div class="game-layout">
+            <nav class="game-menu" aria-label="Main menu">
+                <p class="menu-label">— MAIN MENU —</p>
+                <button type="button" class="menu-item active" data-panel="about">
+                    <span class="menu-arrow">▶</span> About Me
+                </button>
+                <button type="button" class="menu-item" data-panel="gallery">
+                    <span class="menu-arrow">▶</span> Gallery
+                </button>
+                <button type="button" class="menu-item" data-panel="music">
+                    <span class="menu-arrow">▶</span> Music
+                </button>
+                <p class="menu-hint">↑ ↓ move · Enter select</p>
+            </nav>
+
+            <div class="game-panels">
+                <section id="panel-about" class="game-panel active" aria-labelledby="about-heading">
+                    <h2 id="about-heading" class="panel-title">About Me</h2>
+                    <div class="panel-frame about-card">
+                        <p class="about-lead">
+                            Hey — I'm <strong>m1mbo</strong> (or Rudi, whatever you prefer). I'm 15, from Delhi, India, and I like coding, movies, shows &amp; gaming.
+                        </p>
+
+                        <div class="about-block">
+                            <h3 class="about-label">Dev stuff</h3>
+                            <p>
+                                I've made a few websites. I plan on being a fullstack developer — not sure if I wanna make it my career yet, but I do wanna learn this ability. I use AI to fix my mistakes and make my code neater. <strong>i use arch btw (hyprland btw)</strong>
+                            </p>
+                            <ul class="skills-list">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Python</li>
+                            </ul>
+                        </div>
+
+                        <div class="about-block">
+                            <h3 class="about-label">Shows</h3>
+                            <ul class="tag-list">
+                                <li>Suits</li>
+                                <li>YOU</li>
+                                <li>Tokyo Ghoul</li>
+                            </ul>
+                        </div>
+
+                        <div class="about-block">
+                            <h3 class="about-label">Movies</h3>
+                            <ul class="tag-list">
+                                <li>Fight Club</li>
+                                <li>Perks of Being a Wallflower</li>
+                                <li>Dead Poets Society</li>
+                                <li>Dhurandhar <span class="tag-note">(part 2 &gt; part 1)</span></li>
+                                <li>Devdas</li>
+                            </ul>
+                        </div>
+
+                        <div class="about-block">
+                            <h3 class="about-label">Games</h3>
+                            <ul class="tag-list">
+                                <li>Elden Ring</li>
+                                <li>Dark Souls trilogy</li>
+                                <li>Valorant</li>
+                                <li>God of War trilogy</li>
+                                <li>Assassin's Creed</li>
+                                <li class="tag-highlight">POKEMON</li>
+                            </ul>
+                        </div>
+
+                        <p class="about-outro">welps thats it about me</p>
+                    </div>
+                </section>
+
+                <section id="panel-gallery" class="game-panel" aria-labelledby="gallery-heading" hidden>
+                    <h2 id="gallery-heading" class="panel-title">cute pic of me</h2>
+                    <div class="gallery">
+                        <figure class="card">
+                            <img src="images and gifs/rudi.jpg" alt="Portrait photo" height="400">
+                            <figcaption>Portrait</figcaption>
+                        </figure>
+                        <figure class="card">
+                            <img src="images and gifs/dragon-toothless.gif" alt="Toothless blep" height="400">
+                            <figcaption>Toothless blep</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section id="panel-music" class="game-panel" aria-labelledby="music-heading" hidden>
+                    <h2 id="music-heading" class="panel-title">Music</h2>
+                    <div class="music-layout">
+                        <nav class="track-list" aria-label="Track list">
+                            <button type="button" class="track-item active" data-src="audio/Sum of My Cares [0lF__81eZww].mp3" data-title="Sum of my cares" data-artist="The Long Faces">
+                                <span class="track-num">01</span> Sum of my cares
+                            </button>
+                            <button type="button" class="track-item" data-src="audio/dagabaaz-re.mp3" data-title="Dagabaaz Re" data-artist="Salman Khan, Sonakshi Sinha">
+                                <span class="track-num">02</span> Dagabaaz Re
+                            </button>
+                            <button type="button" class="track-item" data-src="audio/leave-her-johnny.mp3" data-title="Leave Her Johnny" data-artist="Assassin's Creed IV">
+                                <span class="track-num">03</span> Leave Her Johnny
+                            </button>
+                            <button type="button" class="track-item" data-src="audio/freaks.mp3" data-title="Freaks" data-artist="Surf Curse">
+                                <span class="track-num">04</span> Freaks
+                            </button>
+                            <button type="button" class="track-item" data-src="audio/kodak.mp3" data-title="Kodak" data-artist="KING, Seedhe Maut">
+                                <span class="track-num">05</span> Kodak
+                            </button>
+                        </nav>
+                        <div class="panel-frame player-section">
+                            <p class="track-title" id="now-playing-title">Sum of my cares</p>
+                            <p class="artist" id="now-playing-artist">The Long Faces</p>
+                            <audio id="music-player" controls>
+                                <source src="audio/Sum of My Cares [0lF__81eZww].mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <footer class="game-footer">
+            <span class="blink">▸</span> Select a menu option to continue
+        </footer>
+    </div>
+
+    <script src="sounds.js"></script>
+    <script src="menu.js"></script>
+    <script src="music.js"></script>
+</body>
+</html>
